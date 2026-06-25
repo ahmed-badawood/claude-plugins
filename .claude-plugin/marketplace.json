@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ahmed-badawood",
+  "description": "Ahmed Badawood's Claude Code plugins.",
+  "owner": {
+    "name": "Ahmed Badawood",
+    "url": "https://github.com/ahmed-badawood"
+  },
+  "plugins": [
+    {
+      "name": "arabic",
+      "description": "Arabic for Claude Code — build correct Arabic-first frontends (RTL, typography, numerals, bidi) and write/review eloquent (بليغ) Arabic UI copy.",
+      "source": "./plugins/arabic",
+      "category": "design"
+    }
+  ]
+}
