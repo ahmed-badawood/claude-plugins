@@ -1,0 +1,18 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sibawayh — the Arabic linter">
+  <title>Sibawayh — the grammarian for your Arabic</title>
+  <!-- ink slab -->
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="#13212e"/>
+  <rect x="10" y="10" width="236" height="236" rx="48" fill="none" stroke="#e0b341" stroke-width="2" opacity="0.35"/>
+
+  <!-- gold diacritic (a fatḥa-like accent) above the first line -->
+  <circle cx="182" cy="70" r="6.5" fill="#e0b341"/>
+
+  <!-- three RTL "lines of Arabic text" (right-aligned, varying width) -->
+  <rect x="96"  y="80"  width="104" height="14" rx="7" fill="#f3ece0"/>
+  <rect x="70"  y="120" width="130" height="14" rx="7" fill="#f3ece0"/>
+  <rect x="120" y="160" width="80"  height="14" rx="7" fill="#f3ece0"/>
+
+  <!-- the linter flags the middle line: green wavy underline -->
+  <path d="M70,142 q8,-8 16,0 q8,8 16,0 q8,-8 16,0 q8,8 16,0 q8,-8 16,0 q8,8 16,0 q8,-8 16,0 q8,8 16,0"
+        fill="none" stroke="#36d399" stroke-width="5" stroke-linecap="round"/>
+</svg>

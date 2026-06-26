@@ -1,0 +1,13 @@
+{
+  "name": "sibawayh",
+  "description": "سيبويه — the grammarian for your Arabic. Two skills: build correct Arabic-first frontends (RTL, typography, numerals, bidi) and write eloquent (بليغ) Arabic UI copy that isn't secretly English. Composes with frontend-design and impeccable.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ahmed Badawood",
+    "url": "https://github.com/ahmed-badawood"
+  },
+  "homepage": "https://github.com/ahmed-badawood/sibawayh",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "keywords": ["arabic", "rtl", "i18n", "localization", "ux-writing", "typography", "بلاغة"]
+}

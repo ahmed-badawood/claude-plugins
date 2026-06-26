@@ -1,9 +1,0 @@
-{
-  "name": "arabic",
-  "description": "Arabic for Claude Code: build correct Arabic-first frontends (RTL, typography, numerals, bidi) and write/review eloquent (بليغ) Arabic UI copy. Composes with frontend-design and impeccable.",
-  "version": "0.1.0",
-  "author": {
-    "name": "Ahmed Badawood",
-    "url": "https://github.com/ahmed-badawood"
-  }
-}

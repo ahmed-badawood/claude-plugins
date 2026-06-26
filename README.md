@@ -1,33 +1,36 @@
-# ahmed-badawood — Claude Code plugins
+<p align="center">
+  <img src="icon.svg" width="120" alt="Sibawayh" />
+</p>
 
-A [Claude Code](https://claude.com/claude-code) plugin marketplace. Add it once, install what you need.
+<h1 align="center">سيبويه · sibawayh</h1>
 
-```bash
-/plugin marketplace add ahmed-badawood/claude-plugins
-/plugin install arabic
-```
+<p align="center"><em>The grammarian for your Arabic.</em></p>
 
-## Plugins
+---
 
-### `arabic` — Arabic for Claude Code
+Named for [Sībawayh](https://en.wikipedia.org/wiki/Sibawayh) — the man who wrote *Al-Kitāb* ("The Book"), the work so definitive Arabic grammar still answers to it. He had one verdict for a sentence: **correct, or not.** This plugin is that verdict for your Arabic UI — a linter with a soul. It doesn't just translate; it tells you when your Arabic is secretly English wearing a thobe, and fixes it.
 
-Two complementary skills for building Arabic-first products. They cover different layers and compose with `frontend-design` / `impeccable`:
+A [Claude Code](https://claude.com/claude-code) plugin bundling two skills:
 
-| Skill | Layer | Covers |
+| Skill | Layer | What it does |
 |---|---|---|
-| **designing-arabic-frontends** | rendering | RTL layout, Arabic typography & fonts, Eastern/Western numerals, locale-aware dates/currency, bidi text, icon mirroring, RTL-safe Tailwind |
-| **writing-eloquent-arabic** | wording | flags ركيك/calqued Arabic UI copy and rewrites it بليغ — register, idiom, word-order, connector, and calque failure modes |
+| **designing-arabic-frontends** | the *rendering* | RTL layout, Arabic typography & fonts, Eastern/Western numerals, locale-aware dates & currency, bidi text, icon mirroring, RTL-safe Tailwind |
+| **writing-eloquent-arabic** | the *wording* | flags ركيك / calqued Arabic copy and rewrites it بليغ — register, idiom, word-order, connector, and calque failure modes |
 
-Both were built with TDD-for-documentation: every rule targets a failure observed in real agent testing, and the prescriptions were re-verified by blind A/B until the failures disappeared.
+One builds Arabic that looks right; the other writes Arabic that *sounds* right. Both compose with `frontend-design` and `impeccable`.
 
-Each skill triggers on its own and can also be installed standalone via the [skills CLI](https://github.com/vercel-labs/skills):
+## Why trust it
+
+Both skills were built with TDD-for-documentation — every rule targets a failure caught in real agent testing, then re-verified by blind A/B until the failures disappeared. `writing-eloquent-arabic` went from a baseline where **10/10 strings came back weak** to a final blind A/B of **7 wins / 0 losses** (failure modes 11 → 2 vs. naive).
+
+## Install
 
 ```bash
-npx skills add ahmed-badawood/designing-arabic-frontends
-npx skills add ahmed-badawood/writing-eloquent-arabic
+/plugin marketplace add ahmed-badawood/sibawayh
+/plugin install sibawayh@sibawayh
 ```
 
-> Install the **plugin** or the **standalone skills**, not both at once — same skill name loaded twice collides.
+Claude Code discovers both skills automatically. Each triggers on its own — Arabic UI work pulls in the design skill, Arabic copy pulls in the eloquence skill — and they follow the [Agent Skills spec](https://agentskills.io/specification), so they work with any agent that supports `SKILL.md`.
 
 ## License
 
